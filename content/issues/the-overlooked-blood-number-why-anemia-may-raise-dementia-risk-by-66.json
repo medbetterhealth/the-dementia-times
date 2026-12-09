@@ -1,0 +1,428 @@
+{
+  "title": "The Overlooked Blood Number: Why Anemia May Raise Dementia Risk by 66%",
+  "slug": "the-overlooked-blood-number-why-anemia-may-raise-dementia-risk-by-66",
+  "issueNumber": 63,
+  "publishedDate": "2026-12-09",
+  "sourceUrl": "https://www.linkedin.com/pulse/overlooked-blood-number-why-anemia-may-raise-dementia-erik-ilyayev-259ae",
+  "author": "Dr. Erik Ilyayev, MD",
+  "excerpt": "Most conversations about dementia focus on scans, memory tests, and genetics. A 2026 JAMA Network Open study of 2,282 older adults shows why low hemoglobin on a routine blood panel was linked to a 66% higher dementia risk—and up to 3.6× higher when paired with elevated neurodegeneration biomarkers.",
+  "topics": [
+    "Dementia Prevention",
+    "Brain Health",
+    "Blood Biomarkers"
+  ],
+  "coverImage": "/assets/issues/the-overlooked-blood-number-why-anemia-may-raise-dementia-risk-by-66/cover.jpg",
+  "coverAlt": "Black-and-white photograph of an older adult sitting by a window holding a warm mug beside editorial text: “Subtle fatigue in older adults often hides measurable blood abnormalities.”",
+  "coverWidth": 1600,
+  "coverHeight": 900,
+  "images": [
+    {
+      "src": "/assets/issues/the-overlooked-blood-number-why-anemia-may-raise-dementia-risk-by-66/image-1.jpg",
+      "alt": "Editorial graphic highlighting a 66% higher risk of developing dementia for people with anemia, noting low hemoglobin deprives the brain of oxygen, fuels chronic oxidative stress, and shows a stronger association in men.",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "src": "/assets/issues/the-overlooked-blood-number-why-anemia-may-raise-dementia-risk-by-66/image-2.jpg",
+      "alt": "Study timeline showing baseline, measurement, and result across more than 2,200 dementia-free adults over 60 tracked for an average of 9 years alongside neurodegeneration blood biomarkers.",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "src": "/assets/issues/the-overlooked-blood-number-why-anemia-may-raise-dementia-risk-by-66/image-3.jpg",
+      "alt": "Two-by-two risk matrix showing anemia combined with elevated brain biomarkers creates the highest dementia risk tier.",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "src": "/assets/issues/the-overlooked-blood-number-why-anemia-may-raise-dementia-risk-by-66/image-4.jpg",
+      "alt": "Chart comparing oxygen delivery and chronic brain stress as hemoglobin deficiency progresses, showing falling oxygen support alongside rising brain inflammation.",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "src": "/assets/issues/the-overlooked-blood-number-why-anemia-may-raise-dementia-risk-by-66/image-5.jpg",
+      "alt": "Comparison of overt physical symptoms of anemia—shortness of breath, pale skin, unusual coldness, and persistent fatigue—versus invisible biological signals including inflammation, neuronal damage, and early Alzheimer’s changes.",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "src": "/assets/issues/the-overlooked-blood-number-why-anemia-may-raise-dementia-risk-by-66/image-6.jpg",
+      "alt": "Checklist of five nutrition and systemic health pillars supporting healthy hemoglobin levels: iron, vitamin B12, C, and folate, sufficient protein, gut health, and metabolic condition management.",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "src": "/assets/issues/the-overlooked-blood-number-why-anemia-may-raise-dementia-risk-by-66/image-7.jpg",
+      "alt": "Pull-quote graphic: “The takeaway isn’t to worry about every lab value. It’s to recognize that some of the simplest markers can carry more information than we give them credit for.” The Dementia Times · JAMA Network Open (2026).",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "src": "/assets/issues/the-overlooked-blood-number-why-anemia-may-raise-dementia-risk-by-66/image-8.jpg",
+      "alt": "Subscribe to Straight Talk with Dr. Erik.",
+      "width": 2232,
+      "height": 369
+    }
+  ],
+  "sections": [
+    {
+      "type": "heading",
+      "text": "ISSUE NO. 63 · HEMOGLOBIN, BLOOD BIOMARKERS, AND DEMENTIA RISK: WHAT A ROUTINE BLOOD TEST CAN REVEAL"
+    },
+    {
+      "type": "paragraph",
+      "text": "Most conversations about dementia revolve around brain scans, memory testing, and family history. Almost nobody looks twice at the hemoglobin line on a standard annual blood test."
+    },
+    {
+      "type": "paragraph",
+      "text": "Yet every minute, the human brain consumes roughly a fifth of the body’s oxygen supply — and hemoglobin, the iron-rich protein inside red blood cells, is what delivers it. When hemoglobin drifts low enough to cross into anemia, the early signs rarely look dramatic. They look like slower mornings, shorter stamina, or extra afternoon fog: the exact shifts people quietly write off as age."
+    },
+    {
+      "type": "paragraph",
+      "text": "A 2026 study in JAMA Network Open from researchers at Sweden’s Karolinska Institutet shows why that overlooked line on a routine Complete Blood Count (CBC) deserves far closer attention."
+    },
+    {
+      "type": "image",
+      "src": "/assets/issues/the-overlooked-blood-number-why-anemia-may-raise-dementia-risk-by-66/image-1.jpg",
+      "alt": "Editorial graphic highlighting a 66% higher risk of developing dementia for people with anemia, noting low hemoglobin deprives the brain of oxygen, fuels chronic oxidative stress, and shows a stronger association in men.",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "type": "heading",
+      "text": "A 66% HIGHER RISK — HIDING ON A ROUTINE BLOOD PANEL"
+    },
+    {
+      "type": "paragraph",
+      "text": "Even after accounting for age, sex, education, chronic kidney disease, heart disease, stroke history, cancer, underweight status, vitamin and iron supplements, and baseline inflammation, older adults with anemia carried a 66% higher risk of developing dementia than those with normal hemoglobin levels (adjusted hazard ratio 1.66; 95% CI, 1.21–2.28)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Just as striking, the association was notably stronger in older men. While women more often experience lower hemoglobin earlier in life for reproductive reasons, anemia emerging later in life in men is less common — and more frequently signals underlying chronic inflammation, kidney strain, hidden blood loss, or nutritional deficiency."
+    },
+    {
+      "type": "image",
+      "src": "/assets/issues/the-overlooked-blood-number-why-anemia-may-raise-dementia-risk-by-66/image-2.jpg",
+      "alt": "Study timeline showing baseline, measurement, and result across more than 2,200 dementia-free adults over 60 tracked for an average of 9 years alongside neurodegeneration blood biomarkers.",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "type": "heading",
+      "text": "NEARLY A DECADE OF FOLLOW-UP BEFORE DIAGNOSIS"
+    },
+    {
+      "type": "paragraph",
+      "text": "Rather than relying on a single snapshot, the Karolinska team followed 2,282 dementia-free adults aged 60 and older (median age 72.2; 61.6% women) in the Swedish National Study on Aging and Care in Kungsholmen (SNAC-K) for an average of 9.3 years."
+    },
+    {
+      "type": "paragraph",
+      "text": "At baseline, researchers measured hemoglobin using World Health Organization anemia cutoffs (below 13.0 g/dL for men and below 12.0 g/dL for women) alongside advanced blood biomarkers tied to Alzheimer’s disease and neurodegeneration. Over follow-up, 362 participants (15.9%) developed dementia."
+    },
+    {
+      "type": "image",
+      "src": "/assets/issues/the-overlooked-blood-number-why-anemia-may-raise-dementia-risk-by-66/image-3.jpg",
+      "alt": "Two-by-two risk matrix showing anemia combined with elevated brain biomarkers creates the highest dementia risk tier.",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "type": "heading",
+      "text": "WHEN LOW HEMOGLOBIN OVERLAPS WITH BRAIN PATHOLOGY"
+    },
+    {
+      "type": "paragraph",
+      "text": "The study’s biggest clue sat beneath the surface years before any diagnosis appeared. Older adults with anemia already had higher baseline levels of three key neurodegeneration blood biomarkers:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "NfL (neurofilament light chain): a marker of nerve-fiber injury (β = 0.25; 95% CI, 0.19–0.31)",
+        "p-tau217: a sensitive blood marker of Alzheimer’s-related tau pathology (β = 0.22; 95% CI, 0.15–0.30)",
+        "GFAP (glial fibrillary acidic protein): a marker of brain inflammation and astrocyte activation (β = 0.08; 95% CI, 0.03–0.12)"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "When anemia coincided with elevated biomarkers, dementia risk jumped into the highest tier:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Anemia + high NfL: 3.64× higher dementia risk (aHR 3.64; 95% CI, 2.39–5.56), compared with 2.16× for high NfL alone.",
+        "Anemia + high p-tau217: 3.01× higher dementia risk (aHR 3.01; 95% CI, 1.99–4.55 — reaching 3.94× in men vs. 2.91× in women), compared with 2.11× for high p-tau217 alone."
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/assets/issues/the-overlooked-blood-number-why-anemia-may-raise-dementia-risk-by-66/image-4.jpg",
+      "alt": "Chart comparing oxygen delivery and chronic brain stress as hemoglobin deficiency progresses, showing falling oxygen support alongside rising brain inflammation.",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "type": "heading",
+      "text": "WHY LOW HEMOGLOBIN STRESSES THE BRAIN — AND TWO HONEST CAVEATS"
+    },
+    {
+      "type": "paragraph",
+      "text": "Because the brain depends on uninterrupted oxygen delivery, chronically low hemoglobin forces neural networks to work under quiet, ongoing physiological strain. Over years, reduced oxygen support can promote oxidative stress, microvascular vulnerability, and neuroinflammation — lowering the brain’s resilience against Alzheimer’s and vascular changes."
+    },
+    {
+      "type": "paragraph",
+      "text": "Two important clinical caveats from the study itself keep the findings grounded:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Observational data cannot prove single-cause causation. The study highlights a strong longitudinal link and biological interplay, not proof that low hemoglobin alone triggers Alzheimer’s disease.",
+        "Most late-life anemia is not simple low iron. In this cohort, 90.5% of anemia cases were normocytic — the type commonly driven by chronic inflammation, kidney changes, or underlying medical conditions rather than diet alone. Families should never start high-dose iron supplements without a doctor diagnosing the root cause first."
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/assets/issues/the-overlooked-blood-number-why-anemia-may-raise-dementia-risk-by-66/image-5.jpg",
+      "alt": "Comparison of overt physical symptoms of anemia—shortness of breath, pale skin, unusual coldness, and persistent fatigue—versus invisible biological signals including inflammation, neuronal damage, and early Alzheimer’s changes.",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "type": "heading",
+      "text": "LOOKING PAST “NORMAL ENOUGH” ON ROUTINE LAB WORK"
+    },
+    {
+      "type": "paragraph",
+      "text": "Hemoglobin is already built into a standard Complete Blood Count (CBC). Instead of accepting a quick “labs look fine,” bring a sharper lens to the next primary care appointment — especially if you or a loved one notices:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Persistent afternoon fatigue or dropping stamina",
+        "Shortness of breath on ordinary light effort",
+        "Pale skin or unusual coldness in hands and feet",
+        "Subtle fogginess that feels different from a year ago"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Ask to see the exact hemoglobin number and multi-year trend. If it is low or drifting down, ask whether checking ferritin (iron stores), vitamin B12, folate, and kidney function makes sense to pinpoint why."
+    },
+    {
+      "type": "image",
+      "src": "/assets/issues/the-overlooked-blood-number-why-anemia-may-raise-dementia-risk-by-66/image-6.jpg",
+      "alt": "Checklist of five nutrition and systemic health pillars supporting healthy hemoglobin levels: iron, vitamin B12, C, and folate, sufficient protein, gut health, and metabolic condition management.",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "type": "heading",
+      "text": "SUPPORTING HEALTHY HEMOGLOBIN — GUIDED BY LABS"
+    },
+    {
+      "type": "paragraph",
+      "text": "Once a physician rules out hidden bleeding, kidney strain, or chronic inflammatory causes, daily nutrition and systemic care help keep red blood cell production steady:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Iron: the core building block of hemoglobin (guided by blood work so you avoid guessing or over-supplementing).",
+        "Vitamin B12, Vitamin C, and Folate: essential partners for red blood cell formation and iron absorption.",
+        "Sufficient Protein: provides the amino acids needed for hemoglobin production and healthy aging.",
+        "Gut Health: supports reliable nutrient absorption from meals.",
+        "Metabolic & Chronic Condition Management: keeping blood sugar, kidney health, and chronic inflammation well managed protects long-term blood health."
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/assets/issues/the-overlooked-blood-number-why-anemia-may-raise-dementia-risk-by-66/image-7.jpg",
+      "alt": "Pull-quote graphic: “The takeaway isn’t to worry about every lab value. It’s to recognize that some of the simplest markers can carry more information than we give them credit for.” The Dementia Times · JAMA Network Open (2026).",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "type": "paragraph",
+      "text": "The goal is not to worry over every lab line. It is to stop dismissing persistent fatigue and recognize how much actionable health data can sit inside one routine blood draw."
+    },
+    {
+      "type": "paragraph",
+      "text": "Source: Valletta M, Vetrano DL, Qiu C, et al. “Anemia and Blood Biomarkers of Alzheimer Disease in Dementia Development.” JAMA Network Open. 2026;9(4):e264029.",
+      "href": "https://doi.org/10.1001/jamanetworkopen.2026.4029"
+    },
+    {
+      "type": "heading",
+      "text": "THE GUIDE MODEL: MEDICARE’S DEMENTIA CARE PROGRAM"
+    },
+    {
+      "type": "paragraph",
+      "text": "Findings like this remind us that brain health and daily resilience depend on whole-body medical care — not memory symptoms alone. And for families already caring for a loved one with dementia at home, the right support changes daily life."
+    },
+    {
+      "type": "paragraph",
+      "text": "GUIDE stands for Guiding an Improved Dementia Experience."
+    },
+    {
+      "type": "paragraph",
+      "text": "Through Medicare’s GUIDE Model, MedBetterHealth helps eligible families access structured dementia-care support at home at no cost."
+    },
+    {
+      "type": "paragraph",
+      "text": "MedBetterHealth participates in this 8-year CMS initiative designed to support people living with dementia and the family caregivers caring for them at home."
+    },
+    {
+      "type": "paragraph",
+      "text": "Eligible families may receive:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "A dedicated dementia care navigator",
+        "A 24/7 support line for urgent questions and concerns",
+        "Caregiver education and training",
+        "Medicare-covered respite care, so someone can step in and caregivers can take a break"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "You can check eligibility here:"
+    },
+    {
+      "type": "paragraph",
+      "text": "https://medbetterhealth.org/guide",
+      "bold": true,
+      "href": "https://guide.medbetterhealth.org/news"
+    },
+    {
+      "type": "paragraph",
+      "text": "Eligibility depends on Medicare coverage, diagnosis, and other program requirements. Availability of specific services, including respite care, is subject to additional criteria."
+    },
+    {
+      "type": "paragraph",
+      "text": "Even if your family does not qualify for the GUIDE Model, MedBetterHealth remains committed to supporting caregivers through practical, evidence-based dementia education."
+    },
+    {
+      "type": "paragraph",
+      "text": "For more dementia-care education, visit:"
+    },
+    {
+      "type": "paragraph",
+      "text": "https://thedementiatimes.com",
+      "bold": true,
+      "href": "https://thedementiatimes.com"
+    },
+    {
+      "type": "paragraph",
+      "text": "For more conversations about dementia, brain health, caregiving, and the future of care, watch Straight Talk with Dr. Erik."
+    },
+    {
+      "type": "image",
+      "src": "/assets/issues/the-overlooked-blood-number-why-anemia-may-raise-dementia-risk-by-66/image-8.jpg",
+      "alt": "Subscribe to Straight Talk with Dr. Erik.",
+      "width": 2232,
+      "height": 369
+    },
+    {
+      "type": "paragraph",
+      "text": "https://www.youtube.com/@ErikIlyayev",
+      "bold": true,
+      "href": "https://www.youtube.com/@ErikIlyayev"
+    },
+    {
+      "type": "paragraph",
+      "text": "This is education, not medical advice. Alzheimer’s testing, diagnosis, treatment options, brain health, and care planning should be discussed with a qualified healthcare professional."
+    },
+    {
+      "type": "paragraph",
+      "text": "Thank you for reading The Dementia Times."
+    },
+    {
+      "type": "paragraph",
+      "text": "With gratitude,"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dr. Erik Ilyayev, MD",
+      "bold": true
+    },
+    {
+      "type": "paragraph",
+      "text": "CEO, MedBetterHealth"
+    },
+    {
+      "type": "paragraph",
+      "text": "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+    },
+    {
+      "type": "paragraph",
+      "text": "A NOTE FOR HEALTHCARE & HOME CARE PROFESSIONALS"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you work in home care, geriatrics, elder law, neurology, nursing, assisted living, adult day care, care management, behavioral health, primary care, hospital discharge planning, respite care, senior living, occupational therapy, or any field supporting dementia families — I would love to have you on my podcast, Straight Talk with Dr. Erik."
+    },
+    {
+      "type": "paragraph",
+      "text": "I’m always looking for professionals with real frontline experience and meaningful insight into dementia care and caregiver support."
+    },
+    {
+      "type": "paragraph",
+      "text": "If that sounds like you, let’s connect."
+    },
+    {
+      "type": "paragraph",
+      "text": "Florida Trend Media Company",
+      "bold": true,
+      "href": "https://www.linkedin.com/company/floridatrend/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Alzheimer's Foundation of America",
+      "bold": true,
+      "href": "https://www.linkedin.com/company/alzheimer%27s-foundation-of-america/"
+    },
+    {
+      "type": "paragraph",
+      "text": "South Florida Business Journal",
+      "bold": true,
+      "href": "https://www.linkedin.com/company/south-florida-business-journal/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Florida Department of Elder Affairs",
+      "bold": true,
+      "href": "https://www.linkedin.com/company/fdoea/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Aging with Dignity",
+      "bold": true,
+      "href": "https://www.linkedin.com/company/aging-with-dignity/"
+    },
+    {
+      "type": "paragraph",
+      "text": "American Society on Aging",
+      "bold": true,
+      "href": "https://www.linkedin.com/company/american-society-on-aging/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Family Caregiver Alliance / National Center on Caregiving",
+      "bold": true,
+      "href": "https://www.linkedin.com/company/family-caregiver-alliance/"
+    },
+    {
+      "type": "paragraph",
+      "text": "AARP",
+      "bold": true,
+      "href": "https://www.linkedin.com/company/aarp/"
+    },
+    {
+      "type": "paragraph",
+      "text": "USF Health Byrd Alzheimer's Institute",
+      "bold": true,
+      "href": "https://www.linkedin.com/company/usf-health-byrd-alzheimer%27s-institute/"
+    }
+  ],
+  "disclaimer": "",
+  "hasInlineYoutubeBanner": true
+}
